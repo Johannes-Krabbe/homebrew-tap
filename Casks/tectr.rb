@@ -1,8 +1,8 @@
 # The template for Casks/tectr.rb in johannes-krabbe/homebrew-tap. scripts/release.sh
 # fills in the version and checksum, so edit this file rather than the tap's copy.
 cask "tectr" do
-  version "0.10.1"
-  sha256 "b9cc392f6934d08ec6a848a5ba7610902c753ca84d3682db4e5ef1d819eca2bc"
+  version "0.10.2"
+  sha256 "2b594c367d087b26debdd738f585952d885ba4164a4a7ed9c2e8181a30e729f8"
 
   url "https://github.com/Johannes-Krabbe/tectr/releases/download/v#{version}/tectr_#{version}_darwin_arm64.tar.gz"
   name "tectr"
